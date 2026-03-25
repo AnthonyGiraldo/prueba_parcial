@@ -29,7 +29,7 @@ public class Main {
         System.out.println("==========================================");
 
         Persona p1 = new Persona();                                      // constructor por defecto
-        Persona p2 = new Persona("Ana", "Torres", 30, "CC-1001");       // constructor con parametros
+        Persona p2 = new    Persona("Ana", "Torres", 30, "CC-1001");       // constructor con parametros
 
         p1.presentarse();
         p2.presentarse();

@@ -34,7 +34,8 @@ public class Calculadora {
      */
     public String sumar(String a, String b) {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-        return "";   // ← reemplaza esta línea
+        System.out.println("sumar(String, String)");
+        return "a + b";   // ← reemplaza esta línea
     }
 
     // ── Versiones sobrecargadas de calcularArea() ────────────────────────────

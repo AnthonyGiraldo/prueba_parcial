@@ -36,7 +36,7 @@ public class Circulo extends FiguraGeometrica {
     @Override
     public double calcularArea() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-        return 0;   // ← reemplaza esta línea con la fórmula correcta
+        return PI * radio * radio;   // ← reemplaza esta línea con la fórmula correcta
     }
 
     @Override

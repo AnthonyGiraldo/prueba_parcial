@@ -37,7 +37,8 @@ public class Triangulo extends FiguraGeometrica {
     @Override
     public double calcularArea() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-        return 0;   // ← reemplaza esta línea con los dos pasos indicados
+        double s = (ladoA + ladoB + ladoC) / 2.0;
+        return Math.sqrt(s * (s - ladoA) * (s - ladoB) * (s - ladoC));   // ← reemplaza esta línea con los dos pasos indicados
     }
 
     @Override

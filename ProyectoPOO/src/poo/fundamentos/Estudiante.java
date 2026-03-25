@@ -52,7 +52,12 @@ public class Estudiante extends Persona {
      */
     public void setPromedio(double promedio) {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-
+        if (0 <= 5){
+            this.promedio = promedio;
+        }
+        else{
+            System.out.println("promedio invalida" + promedio);
+            }
     }
 
     // ── Sobreescritura (Polimorfismo en tiempo de ejecución) ─────────────────
@@ -74,6 +79,8 @@ public class Estudiante extends Persona {
      */
     public boolean estaAprobado() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-        return false;   // ← reemplaza esta línea con la condición correcta
+        // ← reemplaza esta línea con la condición correcta
+        
+        return promedio >= 3; 
     }
 }

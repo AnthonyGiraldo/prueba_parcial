@@ -43,7 +43,8 @@ public abstract class FiguraGeometrica implements Calculable, Dibujable {
      */
     public void describir() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-
+        System.out.println("\n"+ nombre +" Color:"+ color);
+        mostrarResultados();
     }
 
     // ── Métodos abstractos: las subclases ESTÁN OBLIGADAS a implementarlos ───

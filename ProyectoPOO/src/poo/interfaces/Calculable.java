@@ -26,6 +26,7 @@ public interface Calculable {
      */
     default void mostrarResultados() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-
+        System.out.println(" Atea      :"+ String.format("%.2f", calcularArea()));
+        System.out.println(" Perimetro       :"+ String.format("%.2f", calcularPerimetro()));
     }
 }

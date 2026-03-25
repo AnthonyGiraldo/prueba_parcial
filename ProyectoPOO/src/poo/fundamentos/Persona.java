@@ -44,10 +44,16 @@ public class Persona {
      * Completa este setter:
      *   - Si la edad está entre 0 y 120 (inclusive), asígnala a this.edad.
      *   - Si NO es válida, imprime: "Edad inválida: <valor>"
+     * @param edad
      */
     public void setEdad(int edad) {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-
+        if (0 <= 120){
+            this.edad = edad;
+        }
+        else{
+            System.out.println("edad invalida" + edad);
+            }
     }
 
     // ── Métodos ──────────────────────────────────────────────────────────────
@@ -66,6 +72,6 @@ public class Persona {
      */
     public void presentarse() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-
+        System.out.println("Hola, soy"+ getNombreCompleto() +"| ID:"+ identificacion +"| Edad:" + edad);
     }
 }

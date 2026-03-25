@@ -68,6 +68,7 @@ public class Profesor extends Persona {
      */
     public double calcularSalarioAnual() {
         // ── ESCRIBE TU CÓDIGO AQUÍ ──────────────────────────────────────────
-        return 0;   // ← reemplaza esta línea con el cálculo correcto
+        
+        return salario * 12;   // ← reemplaza esta línea con el cálculo correcto
     }
 }
